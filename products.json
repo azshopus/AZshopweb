@@ -58,20 +58,18 @@
     ]
   },
   {
-    "id": "bang-gia-phone-hang-my-tong-hop",
-    "name": "Bảng Giá Phone Xách Tay Mỹ (Cập Nhật Liên Tục)",
-    "price": "Từ 1x.000.000đ",
+    "id": "bang-gia-iphone-tong-hop",
+    "name": "Bảng Giá Phone Tổng hợp",
+    "price": "Từ 3.000.000đ",
     "category": "Phone",
     "status": "Sẵn hàng & Nhận order US",
     "image": "/banner-phone.jpg",
     "description": "Danh sách tổng hợp các dòng điện thoại xách tay Mỹ (LL/A, nguyên seal hoặc likenew). Cần mã/màu/dung lượng khác nhắn Zalo 0906.524.999 - 0876.73.74.75 để check kho nhanh.",
     "specs": [
-      { "label": "iPhone 17 Pro Max 256GB (LL/A)", "value": "Liên hệ / Báo giá Zalo · New seal" },
-      { "label": "iPhone 17 Pro 256GB (LL/A)", "value": "Liên hệ / Báo giá Zalo · New seal" },
-      { "label": "iPhone 16 Pro Max 256GB (LL/A)", "value": "Liên hệ / Báo giá Zalo · Sẵn hàng" },
-      { "label": "iPhone 16 Pro 128GB (LL/A)", "value": "Liên hệ / Báo giá Zalo · Sẵn hàng" },
-      { "label": "iPhone 15 Pro Max 256GB (LL/A)", "value": "Liên hệ / Báo giá Zalo · Likenew" },
-      { "label": "Samsung / Pixel bản Mỹ", "value": "Nhận order US theo yêu cầu" }
-    ]
-  }
-]
+      { "label": "iPhone 18 Pro Max (256GB)", "value": "T-Mobile, new opened, unactivated · 36.300.000 đ" },
+      { "label": "iPad A16 (128GB)", "value": "Verizon, unlocked, used · 9.000.000 đ" },
+      { "label": "iPhone 18 Pro (256GB)", "value": "AT&T, used · 21.000.000 đ" },
+      { "label": "iPhone 16 (128GB)", "value": "AT&T, used · 9.500.000 đ" },
+      { "label": "iPhone 18 Pro (256GB)", "value": "Unlocked, refurbished, Black · 31.000.000 đ" },
+      { "label": "iPhone 16e (128GB)", "value": "Unlocked, nứt kính trước và sau, lỗi camera lens · 7.500.000 đ" },
+      { "label": "iPhone 14 Pro Max (256GB)", "
