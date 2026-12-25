@@ -1,1 +1,57 @@
+<div id="lockScreen" style="position:fixed;inset:0;background:#0b2247;color:#fff;display:flex;align-items:center;justify-content:center;padding:16px;z-index:9999;">
+  <form onsubmit="unlockAdmin(event)" style="background:#fff;color:#0f172a;width:100%;max-width:360px;padding:24px;border-radius:12px;">
+    <h2 style="margin:0 0 8px;color:#0b2247;">Khóa trang Admin</h2>
+    <p style="margin:0 0 14px;font-size:13px;color:#475569;">Nhập mật khẩu quản trị AzShop US</p>
+    <input id="adminPass" type="password" required placeholder="Mật khẩu" style="width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:10px;" />
+    <button type="submit" style="width:100%;padding:10px;border:0;border-radius:8px;background:#b91c1c;color:#fff;font-weight:700;cursor:pointer;">Mở khóa</button>
+    <div id="lockMsg" style="margin-top:10px;font-size:13px;color:#b91c1c;"></div>
+  </form>
+</div>
 
+<script>
+  // Thay chuỗi SHA-256 bên dưới bằng hash của mật khẩu bạn chọn
+  const ADMIN_PASS_HASH = "PASTE_SHA256_HEX_HERE";
+  const MAX_TRIES = 5;
+  const LOCK_MS = 5 * 60 * 1000;
+
+  async function sha256Hex(text) {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+  }
+
+  function checkSession() {
+    if (sessionStorage.getItem("az_admin_ok") === "1") {
+      document.getElementById("lockScreen").style.display = "none";
+    }
+  }
+
+  async function unlockAdmin(e) {
+    e.preventDefault();
+    const msg = document.getElementById("lockMsg");
+    const lockUntil = Number(localStorage.getItem("az_lock_until") || "0");
+    if (Date.now() < lockUntil) {
+      msg.textContent = "Sai quá số lần cho phép. Thử lại sau vài phút.";
+      return;
+    }
+
+    const input = document.getElementById("adminPass").value;
+    const hash = await sha256Hex(input);
+    if (hash === ADMIN_PASS_HASH) {
+      localStorage.removeItem("az_tries");
+      sessionStorage.setItem("az_admin_ok", "1");
+      document.getElementById("lockScreen").style.display = "none";
+    } else {
+      const tries = Number(localStorage.getItem("az_tries") || "0") + 1;
+      localStorage.setItem("az_tries", String(tries));
+      if (tries >= MAX_TRIES) {
+        localStorage.setItem("az_lock_until", String(Date.now() + LOCK_MS));
+        localStorage.removeItem("az_tries");
+        msg.textContent = "Đã khóa tạm 5 phút do nhập sai nhiều lần.";
+      } else {
+        msg.textContent = `Sai mật khẩu (${tries}/${MAX_TRIES}).`;
+      }
+    }
+  }
+
+  checkSession();
+</script>
