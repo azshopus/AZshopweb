@@ -35,11 +35,7 @@
       border: 2px solid #f59e0b;
       background: #fff;
     }
-    header h1 {
-      margin: 0;
-      font-size: 30px;
-      letter-spacing: 1px;
-    }
+    header h1 { margin: 0; font-size: 30px; letter-spacing: 1px; }
     header h1 span { color: #f87171; }
     .slogan {
       margin: 6px 0 18px;
@@ -104,11 +100,7 @@
       color: #0b2247;
       font-weight: 500;
     }
-    .btn-filter.active {
-      background: #0b2247;
-      color: #fff;
-      border-color: #0b2247;
-    }
+    .btn-filter.active { background: #0b2247; color: #fff; border-color: #0b2247; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
@@ -147,18 +139,95 @@
     .price { color: #b91c1c; font-weight: bold; font-size: 19px; margin: 4px 0; }
     .status { font-size: 13px; color: #059669; margin-bottom: 12px; }
     .status.out { color: #6b7280; }
-    .btn-buy {
+    .card-actions {
       margin-top: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn-spec {
+      background: #f1f5f9;
+      color: #0b2247;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 9px 8px;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .btn-spec:hover { background: #e2e8f0; }
+    .btn-buy {
       text-align: center;
       background: #0b2247;
       color: #fff;
       text-decoration: none;
-      padding: 10px;
+      padding: 9px 8px;
       border-radius: 8px;
       font-weight: bold;
-      font-size: 14px;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
     .btn-buy:hover { background: #b91c1c; }
+
+    /* Modal thông số */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 999;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #fff;
+      width: 100%;
+      max-width: 560px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 0;
+      background: #e2e8f0;
+      color: #0f172a;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .modal img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 10px;
+      background: #eef2f6;
+      margin-bottom: 12px;
+    }
+    .modal h2 { margin: 0 0 6px; font-size: 21px; color: #0b2247; }
+    .modal-desc { margin: 8px 0 14px; font-size: 14px; color: #334155; line-height: 1.5; }
+    .spec-table { width: 100%; border-collapse: collapse; margin-bottom: 16px; font-size: 14px; }
+    .spec-table td {
+      padding: 8px 10px;
+      border-bottom: 1px solid #e5e7eb;
+      vertical-align: top;
+    }
+    .spec-table td:first-child { width: 38%; color: #475569; font-weight: 600; background: #f8fafc; }
+    .modal-footer { display: flex; gap: 10px; flex-wrap: wrap; }
+    .modal-footer .btn-buy { flex: 1; padding: 12px; font-size: 15px; }
+
     footer {
       background: #0b2247;
       color: #e5e7eb;
@@ -206,6 +275,22 @@
     <div class="grid" id="catalog">Đang tải danh sách sản phẩm...</div>
   </main>
 
+  <div class="modal-backdrop" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" type="button" aria-label="Đóng" onclick="closeModal()">×</button>
+      <img id="modalImage" src="" alt="" onerror="this.style.display='none'" />
+      <span class="tag" id="modalCategory"></span>
+      <h2 id="modalTitle"></h2>
+      <div class="price" id="modalPrice"></div>
+      <div class="status" id="modalStatus"></div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <table class="spec-table" id="modalSpecs"></table>
+      <div class="modal-footer">
+        <a class="btn-buy" id="modalZalo" href="https://zalo.me/0906524999" target="_blank" rel="noopener">Đặt hàng qua Zalo</a>
+      </div>
+    </div>
+  </div>
+
   <footer>
     <strong>AzShop US - Everything From US</strong><br />
     Hotline / Zalo: <a href="tel:0906524999">0906.524.999</a> ·
@@ -213,75 +298,29 @@
   </footer>
 
   <script>
-    const PRODUCTS = [
-      {
-        name: "Sản phẩm mẫu 1",
-        price: "150.000đ",
-        category: "Hàng Mỹ có sẵn",
-        status: "Còn hàng",
-        image: "https://via.placeholder.com/400x260?text=AZSHOP+US+1"
-      },
-      {
-        name: "Sản phẩm mẫu 2",
-        price: "320.000đ",
-        category: "Bán chạy",
-        status: "Còn hàng",
-        image: "https://via.placeholder.com/400x260?text=AZSHOP+US+2"
-      },
-      {
-        name: "Nhận order mọi link US",
-        price: "Liên hệ báo giá",
-        category: "Order / Ship US",
-        status: "Nhận đơn mỗi ngày",
-        image: "https://via.placeholder.com/400x260?text=ORDER+FROM+US"
-      }
-    ];
-
     const ZALO_PHONE = "0906524999";
+    let PRODUCTS = [];
     let activeCategory = "Tất cả";
 
-    function renderFilters() {
-      const categories = ["Tất cả", ...new Set(PRODUCTS.map(p => p.category))];
-      document.getElementById("categoryFilters").innerHTML = categories.map(cat => `
-        <button class="btn-filter ${cat === activeCategory ? 'active' : ''}" onclick="setCategory('${cat}')">${cat}</button>
-      `).join("");
+    function escapeHtml(str = "") {
+      return String(str).replace(/[&<>"']/g, m => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
     }
 
-    function setCategory(cat) {
-      activeCategory = cat;
-      renderFilters();
-      renderProducts();
-    }
-
-    function renderProducts() {
-      const q = document.getElementById("searchInput").value.toLowerCase().trim();
-      const filtered = PRODUCTS.filter(p => {
-        const matchCat = activeCategory === "Tất cả" || p.category === activeCategory;
-        const matchSearch = p.name.toLowerCase().includes(q);
-        return matchCat && matchSearch;
-      });
-
+    async function loadProducts() {
       const container = document.getElementById("catalog");
-      if (!filtered.length) {
-        container.innerHTML = "<p>Không tìm thấy sản phẩm nào phù hợp.</p>";
-        return;
+      try {
+        const res = await fetch("/products.json?t=" + Date.now());
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        PRODUCTS = Array.isArray(data) ? data : [];
+        renderFilters();
+        renderProducts();
+      } catch (err) {
+        container.innerHTML = "<p>Không tải được danh sách sản phẩm (products.json).</p>";
       }
-
-      container.innerHTML = filtered.map(p => `
-        <article class="card">
-          <img src="${p.image}" alt="${p.name}" loading="lazy" />
-          <span class="tag">${p.category}</span>
-          <h3>${p.name}</h3>
-          <p class="price">${p.price}</p>
-          <p class="status ${p.status.toLowerCase().includes('hết') ? 'out' : ''}">${p.status}</p>
-          <a class="btn-buy" href="https://zalo.me/${ZALO_PHONE}" target="_blank" rel="noopener">Đặt hàng qua Zalo</a>
-        </article>
-      `).join("");
     }
 
-    document.getElementById("searchInput").addEventListener("input", renderProducts);
-    renderFilters();
-    renderProducts();
-  </script>
-</body>
-</html>
+    function renderFilters() {
+      const categories = ["Tất cả", ...new Set
