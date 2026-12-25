@@ -3,36 +3,200 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AZSHOP - Bảng giá & Sản phẩm mới</title>
+  <title>AzShop US - Everything From US</title>
   <style>
     * { box-sizing: border-box; }
-    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #1f2937; }
-    header { background: #1d4ed8; color: #fff; padding: 20px 16px; text-align: center; }
-    header h1 { margin: 0 0 6px; font-size: 24px; }
-    header p { margin: 0; font-size: 14px; opacity: 0.9; }
-    .container { max-width: 1000px; margin: 20px auto; padding: 0 16px; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background: #f5f6f8;
+      color: #1f2937;
+    }
+    header {
+      background: linear-gradient(135deg, #0b2247 0%, #163a70 100%);
+      color: #fff;
+      padding: 28px 16px;
+      text-align: center;
+      border-bottom: 5px solid #b91c1c;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .brand img {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #f59e0b;
+      background: #fff;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 30px;
+      letter-spacing: 1px;
+    }
+    header h1 span { color: #f87171; }
+    .slogan {
+      margin: 6px 0 18px;
+      font-size: 16px;
+      color: #fde68a;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+    .header-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn-header {
+      padding: 10px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+      transition: transform 0.15s ease;
+    }
+    .btn-header:hover { transform: translateY(-1px); }
+    .btn-zalo { background: #0284c7; color: #fff; }
+    .btn-fb { background: #b91c1c; color: #fff; }
+    .highlights {
+      max-width: 1040px;
+      margin: -18px auto 20px;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .highlight-box {
+      background: #fff;
+      padding: 14px 16px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      text-align: center;
+      font-size: 14px;
+      border-top: 3px solid #0b2247;
+    }
+    .highlight-box strong { display: block; color: #0b2247; margin-bottom: 4px; }
+    .container { max-width: 1040px; margin: 20px auto; padding: 0 16px; }
     .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
-    input[type="search"] { flex: 1; min-width: 200px; padding: 10px 14px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 15px; }
+    input[type="search"] {
+      flex: 1;
+      min-width: 220px;
+      padding: 11px 14px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 15px;
+    }
     .filters { display: flex; gap: 8px; flex-wrap: wrap; }
-    .btn-filter { padding: 8px 14px; border: 1px solid #d1d5db; background: #fff; border-radius: 20px; cursor: pointer; font-size: 14px; }
-    .btn-filter.active { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
-    .card { background: #fff; border-radius: 10px; padding: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); display: flex; flex-direction: column; }
-    .card img { width: 100%; height: 160px; object-fit: cover; border-radius: 6px; background: #e5e7eb; margin-bottom: 10px; }
-    .card h3 { margin: 0 0 6px; font-size: 16px; }
-    .price { color: #dc2626; font-weight: bold; font-size: 18px; margin: 4px 0; }
-    .status { font-size: 13px; color: #059669; margin-bottom: 10px; }
+    .btn-filter {
+      padding: 9px 15px;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 14px;
+      color: #0b2247;
+      font-weight: 500;
+    }
+    .btn-filter.active {
+      background: #0b2247;
+      color: #fff;
+      border-color: #0b2247;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 14px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #e5e7eb;
+    }
+    .card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 8px;
+      background: #eef2f6;
+      margin-bottom: 10px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: bold;
+      text-transform: uppercase;
+      color: #0b2247;
+      background: #e0e7ff;
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+      width: fit-content;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 16px; color: #111827; }
+    .price { color: #b91c1c; font-weight: bold; font-size: 19px; margin: 4px 0; }
+    .status { font-size: 13px; color: #059669; margin-bottom: 12px; }
     .status.out { color: #6b7280; }
-    .btn-buy { margin-top: auto; text-align: center; background: #0284c7; color: #fff; text-decoration: none; padding: 9px; border-radius: 6px; font-weight: bold; font-size: 14px; }
-    .btn-buy:hover { background: #0369a1; }
-    footer { text-align: center; padding: 24px 16px; font-size: 13px; color: #6b7280; }
+    .btn-buy {
+      margin-top: auto;
+      text-align: center;
+      background: #0b2247;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .btn-buy:hover { background: #b91c1c; }
+    footer {
+      background: #0b2247;
+      color: #e5e7eb;
+      text-align: center;
+      padding: 24px 16px;
+      font-size: 14px;
+      margin-top: 36px;
+    }
+    footer a { color: #fde68a; text-decoration: none; font-weight: bold; }
   </style>
 </head>
 <body>
   <header>
-    <h1>AZSHOP.US</h1>
-    <p>Cập nhật bảng giá & sản phẩm mới nhất mỗi ngày</p>
+    <div class="brand">
+      <img src="logo.jpg" alt="AzShop US Logo" onerror="this.style.display='none'" />
+      <h1>AzShop <span>US</span></h1>
+    </div>
+    <p class="slogan">Everything From US · You Shop, We Ship</p>
+    <div class="header-actions">
+      <a class="btn-header btn-zalo" href="https://zalo.me/0906524999" target="_blank" rel="noopener">Tư vấn & Báo giá Zalo</a>
+      <a class="btn-header btn-fb" href="https://www.facebook.com/AZshop.us/" target="_blank" rel="noopener">Fanpage Facebook</a>
+    </div>
   </header>
+
+  <section class="highlights">
+    <div class="highlight-box">
+      <strong>100% Hàng Mỹ Chính Hãng</strong>
+      Nhập trực tiếp từ các store & website uy tín tại Mỹ
+    </div>
+    <div class="highlight-box">
+      <strong>You Shop, We Ship</strong>
+      Nhận mua hộ & vận chuyển trọn gói về Việt Nam
+    </div>
+    <div class="highlight-box">
+      <strong>Hỗ Trợ Nhanh Chóng</strong>
+      Báo giá rõ ràng qua Zalo: 0906.524.999
+    </div>
+  </section>
 
   <main class="container">
     <div class="controls">
@@ -43,32 +207,33 @@
   </main>
 
   <footer>
-    Liên hệ Zalo/Hotline: 0906.524.999
+    <strong>AzShop US - Everything From US</strong><br />
+    Hotline / Zalo: <a href="tel:0906524999">0906.524.999</a> ·
+    <a href="https://www.facebook.com/AZshop.us/" target="_blank" rel="noopener">facebook.com/AZshop.us</a>
   </footer>
 
   <script>
-    // Dữ liệu sản phẩm mẫu (sau này có thể đổi sang link Google Sheets CSV)
     const PRODUCTS = [
       {
         name: "Sản phẩm mẫu 1",
         price: "150.000đ",
-        category: "Hàng mới",
+        category: "Hàng Mỹ có sẵn",
         status: "Còn hàng",
-        image: "https://via.placeholder.com/300x200?text=SP+1"
+        image: "https://via.placeholder.com/400x260?text=AZSHOP+US+1"
       },
       {
         name: "Sản phẩm mẫu 2",
         price: "320.000đ",
         category: "Bán chạy",
         status: "Còn hàng",
-        image: "https://via.placeholder.com/300x200?text=SP+2"
+        image: "https://via.placeholder.com/400x260?text=AZSHOP+US+2"
       },
       {
-        name: "Sản phẩm mẫu 3",
-        price: "490.000đ",
-        category: "Hàng mới",
-        status: "Hết hàng",
-        image: "https://via.placeholder.com/300x200?text=SP+3"
+        name: "Nhận order mọi link US",
+        price: "Liên hệ báo giá",
+        category: "Order / Ship US",
+        status: "Nhận đơn mỗi ngày",
+        image: "https://via.placeholder.com/400x260?text=ORDER+FROM+US"
       }
     ];
 
@@ -77,8 +242,7 @@
 
     function renderFilters() {
       const categories = ["Tất cả", ...new Set(PRODUCTS.map(p => p.category))];
-      const el = document.getElementById("categoryFilters");
-      el.innerHTML = categories.map(cat => `
+      document.getElementById("categoryFilters").innerHTML = categories.map(cat => `
         <button class="btn-filter ${cat === activeCategory ? 'active' : ''}" onclick="setCategory('${cat}')">${cat}</button>
       `).join("");
     }
@@ -106,10 +270,11 @@
       container.innerHTML = filtered.map(p => `
         <article class="card">
           <img src="${p.image}" alt="${p.name}" loading="lazy" />
+          <span class="tag">${p.category}</span>
           <h3>${p.name}</h3>
           <p class="price">${p.price}</p>
           <p class="status ${p.status.toLowerCase().includes('hết') ? 'out' : ''}">${p.status}</p>
-          <a class="btn-buy" href="https://zalo.me/${ZALO_PHONE}" target="_blank" rel="noopener">Liên hệ Zalo</a>
+          <a class="btn-buy" href="https://zalo.me/${ZALO_PHONE}" target="_blank" rel="noopener">Đặt hàng qua Zalo</a>
         </article>
       `).join("");
     }
