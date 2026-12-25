@@ -36,5 +36,25 @@
       { "label": "Hệ điều hành", "value": "Windows 11 Pro bản quyền" },
       { "label": "Bảo hành", "value": "Premier Support đến 11/2029 · Bao test & BH 12 tháng" }
     ]
+    {
+  "id": "lenovo-thinkpad-t14s-gen-6-268v",
+  "name": "Lenovo ThinkPad T14s Gen 6 - Core Ultra 7 268V vPro (Lunar Lake)",
+  "price": "32.000.000đ",
+  "category": "Hàng Mỹ có sẵn",
+  "status": "Còn hàng (New 100% - Sẵn sỉ/lẻ)",
+  "image": "/TEN-FILE-ANH.jpg",
+  "description": "ThinkPad T14s Gen 6 chip Lunar Lake siêu tiết kiệm điện, máy New 100%, bảo hành chính hãng Premier Support 36 tháng đến 10/2029. Giá tốt hơn hãng gần 20 triệu, có chia sỉ/lẻ số lượng. ĐC: 63 Tân Lập 2, Thủ Đức & Lữ Gia Q11 · Hotline/Zalo: 0876.73.74.75 - 0906.524.999.",
+  "specs": [
+    { "label": "CPU", "value": "Intel Core Ultra 7 268V vPro (Lunar Lake)" },
+    { "label": "GPU", "value": "Intel Arc Graphics 140V" },
+    { "label": "RAM", "value": "32GB LPDDR5X-8533" },
+    { "label": "SSD", "value": "256GB SSD PCIe" },
+    { "label": "Màn hình", "value": "14\" WUXGA sắc nét, viền mỏng" },
+    { "label": "Camera & Bảo mật", "value": "5MP RGB+IR nhận diện khuôn mặt, Micro, Privacy Shutter" },
+    { "label": "Kết nối", "value": "Wi-Fi 7 BE201, Bluetooth 5.4, USB-A, HDMI 2.1, USB-C (USB4 / TBT4 / DP 2.1)" },
+    { "label": "Hệ điều hành", "value": "Windows 11 Pro bản quyền" },
+    { "label": "Bảo hành", "value": "Premier Support chính hãng đến 10/2029 (36 tháng) · SX 08/2026" }
+  ]
+}
   }
 ]
