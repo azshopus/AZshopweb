@@ -1,15 +1,18 @@
-[
-  {
-    "id": "sp-1",
-    "name": "Sản phẩm mẫu Mỹ 1",
-    "price": "850.000đ",
-    "category": "Hàng Mỹ có sẵn",
-    "status": "Còn hàng",
-    "image": "https://via.placeholder.com/400x260?text=AZSHOP+US+1",
-    "description": "Hàng nhập trực tiếp từ Mỹ, đầy đủ bill/nguồn gốc.",
-    "specs": [
-      { "label": "Xuất xứ", "value": "USA" },
-      { "label": "Tình trạng", "value": "New / Fullbox" }
-    ]
-  }
-]
+{
+  "id": "hp-omnibook-x-flip-14-226v",
+  "name": "HP OmniBook X Flip 14 (Next Gen AI)",
+  "price": "19.500.000đ",
+  "category": "Hàng Mỹ có sẵn",
+  "status": "Còn hàng (New nguyên seal - 01 máy)",
+  "image": "https://via.placeholder.com/400x260?text=HP+OmniBook+X+Flip+14",
+  "description": "Xách tay Mỹ (Best Buy), duy nhất 01 máy người nhà xách về, nguyên seal chưa khui thùng. Copilot+ PC hỗ trợ HP AI Companion, dịch phụ đề trực tiếp, xóa phông & khử ồn. SĐT: 0876.73.74.75 · ĐC: 63 Tân Lập 2, Thủ Đức & Lữ Gia, Q11.",
+  "specs": [
+    { "label": "Xuất xứ", "value": "USA (Best Buy)" },
+    { "label": "CPU / NPU", "value": "Intel Core Ultra 5 226V (NPU 40 TOPS)" },
+    { "label": "RAM", "value": "16GB LPDDR5X" },
+    { "label": "SSD", "value": "512GB" },
+    { "label": "Màn hình", "value": "14\" 2K cảm ứng 400 nits, xoay gập 360°" },
+    { "label": "Pin", "value": "59Wh (Lunar Lake)" },
+    { "label": "Hệ điều hành", "value": "Windows 11" }
+  ]
+}
