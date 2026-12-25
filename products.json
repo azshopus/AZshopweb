@@ -3,7 +3,7 @@
     "id": "hp-omnibook-x-flip-14-226v",
     "name": "HP OmniBook X Flip 14 (Next Gen AI) Ultra 5",
     "price": "19.500.000đ",
-    "category": "Hàng Mỹ có sẵn",
+    "category": "Laptop",
     "status": "Còn hàng",
     "image": "/927990917_3715084878642193_3740577407761143768_n.jpg",
     "description": "Xách tay Mỹ (Best Buy), nguyên seal chưa khui thùng. Copilot+ PC hỗ trợ HP AI Companion, dịch phụ đề trực tiếp, xóa phông & khử ồn. SĐT: 0876.73.74.75 · ĐC: 63 Tân Lập 2, Thủ Đức & Lữ Gia, Q11.",
@@ -21,7 +21,7 @@
     "id": "lenovo-thinkpad-t14s-gen-7-365-vpro",
     "name": "Lenovo ThinkPad T14s Gen 7 - Core Ultra 7 365 vPro - Ram 32GB",
     "price": "37.000.000đ",
-    "category": "Hàng Mỹ có sẵn",
+    "category": "Laptop",
     "status": "Còn hàng (New 100% Full box - Chưa Active)",
     "image": "/922929389_2221265788458045_3633778620181504194_n.jpg",
     "description": "ThinkPad T14s Gen 7 (SX 10/2026) xách tay Mỹ, New 100% chưa kích nguồn, chưa active Windows, Full box. Copilot+ PC (NPU 50 TOPS), Ultra 7 365 vPro, 32GB LPDDR5X, 256GB SSD, 14\" WUXGA, Win 11 Pro. Premier Support đến 11/2029, BH 12 tháng. GD Thủ Đức & Lữ Gia Q11 · Zalo: 0906.524.999 - 0876.999595.",
@@ -41,9 +41,9 @@
     "id": "lenovo-thinkpad-t14s-gen-6-268v",
     "name": "Lenovo ThinkPad T14s Gen 6 - Core Ultra 7 268V vPro (Lunar Lake)",
     "price": "32.000.000đ",
-    "category": "Hàng Mỹ có sẵn",
+    "category": "Laptop",
     "status": "Còn hàng (New 100% - Sẵn sỉ/lẻ)",
-    "image": "867226192_1134620595750022_6726981214854642584_n.jpg",
+    "image": "/867226192_1134620595750022_6726981214854642584_n.jpg",
     "description": "ThinkPad T14s Gen 6 chip Lunar Lake siêu tiết kiệm điện, máy New 100% (SX 08/2026), bảo hành chính hãng Premier Support 36 tháng đến 10/2029. Giá tốt hơn hãng gần 20 triệu, có chia sỉ/lẻ số lượng. ĐC: 63 Tân Lập 2, Thủ Đức & Lữ Gia Q11 · Hotline/Zalo: 0876.73.74.75 - 0906.524.999.",
     "specs": [
       { "label": "CPU", "value": "Intel Core Ultra 7 268V vPro (Lunar Lake)" },
@@ -55,6 +55,23 @@
       { "label": "Kết nối", "value": "Wi-Fi 7 BE201, Bluetooth 5.4, USB-A, HDMI 2.1, USB-C (USB4 / TBT4 / DP 2.1)" },
       { "label": "Hệ điều hành", "value": "Windows 11 Pro bản quyền" },
       { "label": "Bảo hành", "value": "Premier Support chính hãng đến 10/2029 (36 tháng) · SX 08/2026" }
+    ]
+  },
+  {
+    "id": "bang-gia-phone-hang-my-tong-hop",
+    "name": "Bảng Giá Phone Xách Tay Mỹ (Cập Nhật Liên Tục)",
+    "price": "Từ 1x.000.000đ",
+    "category": "Phone",
+    "status": "Sẵn hàng & Nhận order US",
+    "image": "/banner-phone.jpg",
+    "description": "Danh sách tổng hợp các dòng điện thoại xách tay Mỹ (LL/A, nguyên seal hoặc likenew). Cần mã/màu/dung lượng khác nhắn Zalo 0906.524.999 - 0876.73.74.75 để check kho nhanh.",
+    "specs": [
+      { "label": "iPhone 17 Pro Max 256GB (LL/A)", "value": "Liên hệ / Báo giá Zalo · New seal" },
+      { "label": "iPhone 17 Pro 256GB (LL/A)", "value": "Liên hệ / Báo giá Zalo · New seal" },
+      { "label": "iPhone 16 Pro Max 256GB (LL/A)", "value": "Liên hệ / Báo giá Zalo · Sẵn hàng" },
+      { "label": "iPhone 16 Pro 128GB (LL/A)", "value": "Liên hệ / Báo giá Zalo · Sẵn hàng" },
+      { "label": "iPhone 15 Pro Max 256GB (LL/A)", "value": "Liên hệ / Báo giá Zalo · Likenew" },
+      { "label": "Samsung / Pixel bản Mỹ", "value": "Nhận order US theo yêu cầu" }
     ]
   }
 ]
