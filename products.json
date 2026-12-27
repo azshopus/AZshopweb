@@ -58,6 +58,24 @@
     ]
   },
   {
+    "id": "lenovo-thinkpad-t14s-gen-4-i7-1370p",
+    "name": "Lenovo ThinkPad T14s Gen 4 - Core i7-1370P - RAM 32GB",
+    "price": "Từ 17.500.000đ",
+    "category": "Laptop",
+    "status": "Còn hàng (Zin nguyên bản 100%)",
+    "image": "/TEN-FILE-ANH-T14S-GEN4.jpg",
+    "description": "ThinkPad T14s Gen 4 hàng zin nguyên bản 100%, trang bị chip hiệu năng cao Core i7-1370P (14 nhân, mạnh hơn 40% so với i7-1355U đa nhân), RAM 32GB, bảo hành hãng 3 năm. ĐC: 63 Tân Lập 2, Thủ Đức & Lữ Gia Q11 · Zalo/Hotline: 0876.73.74.75 - 0906.524.999.",
+    "specs": [
+      { "label": "CPU", "value": "Intel Core i7-1370P (14 nhân, 24MB Cache — mạnh hơn ~40% so với i7-1355U đa nhân)" },
+      { "label": "RAM", "value": "32GB" },
+      { "label": "SSD", "value": "256GB (hỗ trợ nâng cấp)" },
+      { "label": "Màn hình", "value": "14\" WUXGA (1920x1200)" },
+      { "label": "Bảo mật & Tiện ích", "value": "Camera IR nhận diện khuôn mặt, vân tay (Finger), đèn nền phím (Backlit)" },
+      { "label": "Hệ điều hành", "value": "Windows Pro bản quyền" },
+      { "label": "Tình trạng & Bảo hành", "value": "Hàng zin nguyên bản 100% · Bảo hành hãng 3 năm" }
+    ]
+  },
+  {
     "id": "bang-gia-iphone-tong-hop",
     "name": "Bảng Giá Phone Tổng hợp",
     "price": "Từ 3.000.000đ",
@@ -66,27 +84,27 @@
     "image": "/818365574_2196226594271748_6117314551463610375_n.jpg",
     "description": "Danh sách tổng hợp các dòng điện thoại xách tay Mỹ (LL/A, nguyên seal hoặc likenew). Cần mã/màu/dung lượng khác nhắn Zalo 0906.524.999 - 0876.73.74.75 để check kho nhanh.",
     "specs": [
-      { "label": "iPhone 18 Pro Max (256GB)", "value": "T-Mobile, new opened, unactivated · 36.300.000 đ" },
-      { "label": "iPad A16 (128GB)", "value": "unlocked, used · 9.000.000 đ" },
-      { "label": "iPhone 18 Pro (256GB)", "value": "AT&T, used · 21.500.000 đ" },
+      { "label": "iPhone 18 Pro Max (256GB)", "value": new opened, unactivated · 36.300.000 đ" },
+      { "label": "iPad A16 (128GB)", "value": " LTE Like new· 9.000.000 đ" },
+      { "label": "iPhone 18 Pro (256GB)", "value": "AT&T, Like new · 21.500.000 đ" },
       { "label": "iPhone 16 (128GB)", "value": "AT&T, used · 9.500.000 đ" },
-      { "label": "iPhone 18 Pro (256GB)", "value": "Unlocked Like new, Black · 31.000.000 đ" },
+      { "label": "iPhone 18 Pro (256GB)", "value": "Unlocked, Black · 31.000.000 đ" },
       { "label": "iPhone 16e (128GB)", "value": "Unlocked, nứt kính trước và sau, lỗi camera lens · 7.500.000 đ" },
       { "label": "iPhone 14 Pro Max (256GB)", "value": "Unlocked, lấy main · 5.000.000 đ" },
-      { "label": "iPhone 18 Pro (256GB)", "value": "Unlocked, , Burgundy, 33.000.000 đ" },
-      { "label": "iPhone 17 Pro (256GB)", "value": "AT&T, nứt kính trước sau, LCD tốt, · 17.000.000 đ" },
+      { "label": "iPhone 18 Pro (256GB)", "value": "Unlocked, Burgundy · 33.000.000 đ" },
+      { "label": "iPhone 17 Pro (256GB)", "value": "AT&T, nứt kính trước sau, LCD tốt, Apple sửa kính · 17.000.000 đ" },
       { "label": "iPhone 18 Pro (256GB)", "value": "Unlocked, new activated, Black · 31.500.000 đ" },
       { "label": "iPhone 18 Pro (256GB)", "value": "Unlocked, new, màu sáng · 33.500.000 đ" },
-      { "label": "iPhone 18 Pro Max (256GB)", "value": ", new box, activated, Glacier · 36.000.000 đ" },
+      { "label": "iPhone 18 Pro Max (256GB)", "value": "Spectrum, new opened box, activated, Glacier · 35.000.000 đ" },
       { "label": "MacBook Air 13\" M4 (16GB/256GB)", "value": "Used, không charger · 21.000.000 đ" },
-      { "label": "Samsung Galaxy S26 Ultra (-)", "value": "A condition · 17.000.000 đ" },
+      { "label": "Samsung Galaxy S26 Ultra (-)", "value": ", A condition · 17.000.000 đ" },
       { "label": "iPhone 18 Pro Max (256GB)", "value": "Unlocked, new, Silver · 36.500.000 đ" },
       { "label": "iPhone 18 Pro (256GB)", "value": "Unlocked, new, Glacier · 33.500.000 đ" },
-      { "label": "iPhone 18 Pro Max (256GB)", "value": "new activated, Burgundy/Glacier · 35.500.000 đ" },
+      { "label": "iPhone 18 Pro Max (256GB)", "value": " new activated, Burgundy/Glacier · 35.500.000 đ" },
       { "label": "iPhone 17 Pro Max (256GB)", "value": "AT&T, used · 21.000.000 đ" },
-      { "label": "iPhone 18 Pro Max (256GB)", "value": "new, unactivated, Black · 35.500.000 đ" },
+      { "label": "iPhone 18 Pro Max (256GB)", "value": ",new, unactivated, Black · 35.500.000 đ" },
       { "label": "iPhone 15 Pro Max (256GB)", "value": "Unlocked, cracked screen, LCD tốt · 12.000.000 đ" },
-      { "label": "iPhone 18 Pro (256GB)", "value": ", used · 31.000.000 đ" },
+      { "label": "iPhone 18 Pro (256GB)", "value": "Spectrum, used · 31.000.000 đ" },
       { "label": "iPhone Duo (1TB)", "value": "Verizon, new opened box · 43.000.000 đ" }
     ]
   }
